@@ -358,7 +358,7 @@ This project is a simulation-based proof of concept. Several extensions would be
 
 The complete internship report documents the business context, yard and container data, operational constraints, scoring methodology, implementation steps, simulation examples, and comparative results.
 
-**[Read the complete project report (PDF)](docs/Rapport_placement_conteneurs.pdf)**
+**[Read the complete project report (PDF)](docs/Rapport.pdf)**
 
 Update the relative path if the PDF is stored under a different folder or filename in your repository.
 
