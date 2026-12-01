@@ -290,8 +290,8 @@ container-yard-optimization/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY-NAME.git
-cd REPOSITORY-NAME
+git clone https://github.com/abdouu9/Port-Container-Yard-Optimization.git
+cd Port-Container-Yard-Optimization
 ```
 
 Replace the URL and directory name with your actual GitHub repository details.
